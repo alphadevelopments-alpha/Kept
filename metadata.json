@@ -1,0 +1,6 @@
+{
+  "name": "Kept",
+  "description": "Save it. Actually use it. AI-powered smart bookmarking and lifestyle organizer by ALPHA Developments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
